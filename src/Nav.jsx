@@ -41,7 +41,7 @@ export default function Nav({ searchText, setsearchText, handleSearch, genres = 
 			<nav className='navbar navbar-expand-lg bg-body-tertiary nav'>
 				<div className='container-fluid zi'>
           <Link className='navbar-brand text-white logo-3d-brand ms-3' to='/'>
-            <img src="/MVB_Logo.png" alt="MVB Logo" className="img-fluid" style={{ height: "90px" }} />
+            <img src={`${import.meta.env.BASE_URL }MVB_Logo.png`} alt="MVB Logo" className="img-fluid" style={{ height: "90px" }} />
 					</Link>
 					<button
 						className='navbar-toggler'

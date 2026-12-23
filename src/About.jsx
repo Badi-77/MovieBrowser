@@ -35,7 +35,7 @@ export default function About() {
         {/* Hero Header */}
         <div className="text-center mb-5 pb-4 border-bottom border-secondary border-opacity-25">
           <div className="logo-3d-brand d-inline-block mb-3 fs-1 mt-5">
-		  <img src="/MVB_Logo.png" alt="MVB Logo" className="img-fluid" style={{ height: "120px" }} />
+		  <img src={`${import.meta.env.BASE_URL }MVB_Logo.png`} alt="MVB Logo" className="img-fluid" style={{ height: "120px" }} />
           </div>
           <h1 className="fw-bold mb-3">About MovieBrowser</h1>
           <p className="text-secondary fs-5 mx-auto" style={{ maxWidth: "650px" }}>
