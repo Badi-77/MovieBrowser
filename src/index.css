@@ -1,0 +1,8 @@
+body {
+    -ms-text-overflow: none;
+    -o-text-overflow: none;
+    text-overflow: none;
+}
+body::-webkit-scrollbar {
+    display: none;
+}
